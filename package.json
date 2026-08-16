@@ -4,6 +4,21 @@
   "private": true,
   "description": "Fathom — a bioluminescent deep-sea maze chase that runs entirely in the browser.",
   "devDependencies": {
-    "playwright": "1.61.0"
+    "@types/node": "^26.2.0",
+    "playwright": "1.61.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.2.1"
+  },
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "maze": "node tools/genmaze.mjs",
+    "check": "node tools/smoke.mjs",
+    "behaviour": "node tools/behaviour.mjs",
+    "capture": "node tools/shots.mjs",
+    "proof": "node tools/proof.mjs"
   }
 }
